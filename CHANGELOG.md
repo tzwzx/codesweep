@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.2.8] - 2026-12-02
+
+### Changed
+
+- Updated the bundled `concurrently` dependency to 10.1.0. Without `--quiet`, a parallel stage now prints multi-byte characters (such as Japanese text or emoji) correctly even when their bytes arrive split across two output chunks.
+- Maintenance: refreshed dev dependencies (fallow, oxfmt, oxlint, lefthook, syncpack, bun-types, `@types/node`).
+
 ## [1.2.7] - 2026-11-17
 
 ### Fixed
@@ -117,7 +124,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - `--config` / `-c` option to point at a custom config file, and `--help` / `-h`.
 - Library API: `codesweep`, `loadConfig`, `runParallel`, `runSequential`, and the `isParallelStage` / `isSequentialStage` type guards.
 
-[Unreleased]: https://github.com/tzwzx/codesweep/compare/v1.2.7...HEAD
+[Unreleased]: https://github.com/tzwzx/codesweep/compare/v1.2.8...HEAD
+[1.2.8]: https://github.com/tzwzx/codesweep/compare/v1.2.7...v1.2.8
 [1.2.7]: https://github.com/tzwzx/codesweep/compare/v1.2.6...v1.2.7
 [1.2.6]: https://github.com/tzwzx/codesweep/compare/v1.2.5...v1.2.6
 [1.2.5]: https://github.com/tzwzx/codesweep/compare/v1.2.4...v1.2.5
